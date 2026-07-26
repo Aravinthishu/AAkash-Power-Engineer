@@ -1,0 +1,389 @@
+{
+    "categories": [
+        {
+            "id": "power-quality",
+            "label": "Power Quality",
+            "code": "PQ",
+            "description": "Active Harmonic Mitigation & Reactive Power Compensation",
+            "products": [
+                {
+                    "id": "apf",
+                    "name": "Active Power Filter (APF / AHF)",
+                    "shortName": "APF / AHF",
+                    "code": "APE-APF",
+                    "tag": "SiC-MOSFET",
+                    "tagColor": "blue",
+                    "description": "SiC-MOSFET technology for ultra-fast harmonic compensation up to the 50th order. Supports 3P3W and 3P4W topologies with THDi below 5%.",
+                    "specs": [
+                        { "label": "Technology", "value": "SiC-MOSFET (Ultra-Fast)" },
+                        { "label": "Harmonic Cancellation", "value": "Up to 50th Order" },
+                        { "label": "THDi Output", "value": "< 5% Guaranteed" },
+                        { "label": "Topology", "value": "3P3W / 3P4W" },
+                        { "label": "Power Factor", "value": "1.000 (Unity)" },
+                        { "label": "Response Time", "value": "< 10ms" },
+                        { "label": "Rating", "value": "30A – 600A (Modular)" }
+                    ],
+                    "applications": "Hospitals, Data Centers, Manufacturing Plants, Commercial Buildings",
+                    "images": [
+                        { "src": "/images/products/power-quality/apf-1.jpg", "alt": "Active Power Filter panel front view" },
+                        { "src": "/images/products/power-quality/apf-2.jpg", "alt": "Active Power Filter internal components" },
+                        { "src": "/images/products/power-quality/apf-3.jpg", "alt": "Active Power Filter installed on site" }
+                    ]
+                },
+                {
+                    "id": "asvg",
+                    "name": "Advanced Static Var Generator (ASVG / SVG)",
+                    "shortName": "ASVG / SVG",
+                    "code": "APE-ASVG",
+                    "tag": "Unity PF",
+                    "tagColor": "green",
+                    "description": "Ultra-fast stepless dynamic reactive power compensation achieving unity power factor (1.000). Ideal for fluctuating industrial loads.",
+                    "specs": [
+                        { "label": "Compensation", "value": "Instantaneous Reactive Power" },
+                        { "label": "PF Correction", "value": "Leading & Lagging" },
+                        { "label": "Suppression", "value": "Flicker & Voltage Fluctuation" },
+                        { "label": "Response Time", "value": "< 5ms" },
+                        { "label": "Rating", "value": "50 kVAR – 2000 kVAR" },
+                        { "label": "Communication", "value": "Modbus RTU / TCP" }
+                    ],
+                    "applications": "Steel Plants, Arc Furnaces, Wind Farms, Industrial Loads",
+                    "images": [
+                        { "src": "/images/products/power-quality/asvg-1.jpg", "alt": "Static Var Generator panel front view" },
+                        { "src": "/images/products/power-quality/asvg-2.jpg", "alt": "Static Var Generator internal components" },
+                        { "src": "/images/products/power-quality/asvg-3.jpg", "alt": "Static Var Generator installed on site" }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "solar-bess",
+            "label": "Solar & BESS",
+            "code": "SB",
+            "description": "Solar Inverters, Battery Energy Storage & PV Infrastructure",
+            "products": [
+                {
+                    "id": "on-grid-inverter",
+                    "name": "On-Grid Solar Inverters",
+                    "shortName": "On-Grid Inverter",
+                    "code": "APE-OGI",
+                    "tag": "Grid-Tied",
+                    "tagColor": "green",
+                    "description": "High-efficiency central and string grid-tied inverters for commercial and industrial solar installations with advanced MPPT algorithms.",
+                    "specs": [
+                        { "label": "Type", "value": "Central / String" },
+                        { "label": "Grid", "value": "Grid-Tied" },
+                        { "label": "Efficiency", "value": "≥ 98.5%" },
+                        { "label": "MPPT", "value": "Advanced Multi-MPPT" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/on-grid-inverter-1.jpg", "alt": "On-grid solar inverter front view" }
+                    ]
+                },
+                {
+                    "id": "hybrid-inverter",
+                    "name": "Hybrid Solar Inverters",
+                    "shortName": "Hybrid Inverter",
+                    "code": "APE-HYI",
+                    "tag": "Bi-Directional",
+                    "tagColor": "blue",
+                    "description": "Smart bi-directional inverters enabling seamless transition between grid, solar, and battery modes for uninterrupted power supply.",
+                    "specs": [
+                        { "label": "Mode", "value": "Grid / Solar / Battery" },
+                        { "label": "Transfer", "value": "< 20ms Switchover" },
+                        { "label": "BMS", "value": "Integrated BMS" },
+                        { "label": "Protocol", "value": "RS485 / CAN" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/hybrid-inverter-1.jpg", "alt": "Hybrid solar inverter front view" },
+                        { "src": "/images/products/solar-bess/hybrid-inverter-2.jpg", "alt": "Hybrid solar inverter wall-mounted installation" },
+                        { "src": "/images/products/solar-bess/hybrid-inverter-3.jpg", "alt": "Hybrid solar inverter display panel close-up" },
+                        { "src": "/images/products/solar-bess/hybrid-inverter-4.jpg", "alt": "Hybrid solar inverter display panel close-up" }
+
+                    ]
+                },
+                {
+                    "id": "bess",
+                    "name": "Lithium Battery Energy Storage (BESS)",
+                    "shortName": "BESS / LiFePO4",
+                    "code": "APE-BESS",
+                    "tag": "LiFePO4",
+                    "tagColor": "green",
+                    "description": "LiFePO4 battery energy storage systems for peak shaving, demand management, and backup power in industrial and commercial facilities.",
+                    "specs": [
+                        { "label": "Chemistry", "value": "LiFePO4" },
+                        { "label": "Application", "value": "Peak Shaving / Backup" },
+                        { "label": "Cycle Life", "value": "> 6000 Cycles" },
+                        { "label": "BMS", "value": "Active Balancing" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/bess-1.jpg", "alt": "Battery energy storage system rack front view" },
+                        { "src": "/images/products/solar-bess/bess-2.jpg", "alt": "Battery energy storage system module close-up" },
+                        { "src": "/images/products/solar-bess/bess-3.jpg", "alt": "Battery energy storage system installed on site" },
+                        { "src": "/images/products/solar-bess/bess-4.jpg", "alt": "Battery energy storage system installed on site" },
+                        { "src": "/images/products/solar-bess/bess-5.jpg", "alt": "Battery energy storage system installed on site" },
+                        { "src": "/images/products/solar-bess/bess-6.jpg", "alt": "Battery energy storage system installed on site" }
+
+                    ]
+                },
+                {
+                    "id": "pv-combiner",
+                    "name": "PV Combiner & LT Combiner Boxes",
+                    "shortName": "PV Combiner Box",
+                    "code": "APE-PCB",
+                    "tag": "Weatherproof",
+                    "tagColor": "blue",
+                    "description": "Dustproof and weatherproof PV combiner boxes with integrated SPD protection, fuses, and isolation switches for outdoor solar installations.",
+                    "specs": [
+                        { "label": "Protection", "value": "IP65 / IP67" },
+                        { "label": "SPD", "value": "Type II Integrated" },
+                        { "label": "Isolation", "value": "Switch Fuse Unit" },
+                        { "label": "Rating", "value": "Up to 1500V DC" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/pv-combiner-1.jpg", "alt": "Outdoor PV combiner box closed" },
+                        { "src": "/images/products/solar-bess/pv-combiner-2.jpg", "alt": "PV combiner box open showing internal fuses" },
+                        { "src": "/images/products/solar-bess/pv-combiner-3.jpg", "alt": "PV combiner box mounted on solar farm structure" }
+                    ]
+                },
+                {
+                    "id": "mono-perc-bifacial",
+                    "name": "Mono PERC Solar Module — Bifacial (G2B)",
+                    "shortName": "Mono PERC Bifacial",
+                    "code": "APE-MPB",
+                    "tag": "M10 Half-Cut",
+                    "tagColor": "blue",
+                    "description": "Built with advanced M10 half-cut cells and multi-busbar (MBB) technology featuring round ribbon connectors, these modules deliver improved efficiency, enhanced reliability, and consistent energy generation.",
+                    "specs": [
+                        { "label": "Cell Type", "value": "M10 Half-Cut" },
+                        { "label": "Busbar Design", "value": "MBB, Round Ribbon" },
+                        { "label": "Manufacturing", "value": "NDC Process" },
+                        { "label": "Construction", "value": "Bifacial, Glass-to-Backsheet" },
+                        { "label": "Power Range", "value": "540–550 Wp" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/mono-perc-bifacial-1.jpg", "alt": "Mono PERC bifacial solar module front view" }
+                    ]
+                },
+                {
+                    "id": "mono-perc-monofacial",
+                    "name": "Mono PERC Solar Module — Monofacial",
+                    "shortName": "Mono PERC Monofacial",
+                    "code": "APE-MPM",
+                    "tag": "M10 Half-Cut",
+                    "tagColor": "blue",
+                    "description": "Built with advanced M10 half-cut cells and multi-busbar (MBB) technology featuring round ribbon connectors, these modules deliver improved efficiency, enhanced reliability, and consistent energy generation.",
+                    "specs": [
+                        { "label": "Cell Type", "value": "M10 Half-Cut" },
+                        { "label": "Busbar Design", "value": "MBB, Round Ribbon" },
+                        { "label": "Manufacturing", "value": "NDC Process" },
+                        { "label": "Construction", "value": "Monofacial" },
+                        { "label": "Power Range", "value": "540–550 Wp" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/mono-perc-bifacial-1.jpg", "alt": "Mono PERC monofacial solar module front view" }
+                    ]
+                },
+                {
+                    "id": "ntype-topcon-g2b",
+                    "name": "N-Type TOPCon Solar Module — Bifacial (G2B)",
+                    "shortName": "N-Type TOPCon G2B",
+                    "code": "APE-NTB",
+                    "tag": "TOPCon",
+                    "tagColor": "green",
+                    "description": "Engineered with N-Type TOPCon cell technology, these modules provide higher power output, lower energy losses, improved long-term performance, and greater efficiency while reducing overall system costs.",
+                    "specs": [
+                        { "label": "Efficiency", "value": "Up to 22.84%" },
+                        { "label": "Power Gain", "value": "5% More Power / Area" },
+                        { "label": "BOS Savings", "value": "3.26%" },
+                        { "label": "LCOE Reduction", "value": "1.56%" },
+                        { "label": "Construction", "value": "Bifacial, Glass-to-Backsheet" },
+                        { "label": "Power Range", "value": "590–600 Wp" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/ntype-topcon-g2b-1.jpg", "alt": "N-Type TOPCon bifacial glass-to-backsheet module front view" }
+                    ]
+                },
+                {
+                    "id": "ntype-topcon-g2g",
+                    "name": "N-Type TOPCon Solar Module — Bifacial (G2G)",
+                    "shortName": "N-Type TOPCon G2G",
+                    "code": "APE-NTG",
+                    "tag": "TOPCon",
+                    "tagColor": "green",
+                    "description": "Engineered with N-Type TOPCon cell technology, these modules provide higher power output, lower energy losses, improved long-term performance, and greater efficiency while reducing overall system costs.",
+                    "specs": [
+                        { "label": "Efficiency", "value": "Up to 22.84%" },
+                        { "label": "Power Gain", "value": "5% More Power / Area" },
+                        { "label": "BOS Savings", "value": "3.26%" },
+                        { "label": "LCOE Reduction", "value": "1.56%" },
+                        { "label": "Construction", "value": "Bifacial, Glass-to-Glass" },
+                        { "label": "Power Range", "value": "590–600 Wp" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/ntype-topcon-g2b-1.jpg", "alt": "N-Type TOPCon bifacial glass-to-glass module front view" }
+                    ]
+                },
+                {
+                    "id": "g12r-topcon",
+                    "name": "G12 R TOPCon Series",
+                    "shortName": "G12R TOPCon",
+                    "code": "APE-G12R",
+                    "tag": "High Density",
+                    "tagColor": "red",
+                    "description": "Designed with high-density rectangular cells, these modules maximize power output, optimize space utilization, and deliver exceptional energy yield, high bifacial gain, and long-term durability.",
+                    "specs": [
+                        { "label": "Power Output", "value": "620–640 Wp" },
+                        { "label": "Module Efficiency", "value": "22.95%–23.69%" },
+                        { "label": "Bifacial Gain", "value": "Up to 30%" },
+                        { "label": "Durability", "value": "PID Free, UV Resistant" },
+                        { "label": "Certification", "value": "BIS & UL Certified" },
+                        { "label": "Cell Format", "value": "182mm × 210mm Rectangular" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/solar-bess/g12r-topcon-1.jpg", "alt": "G12R TOPCon module front view" }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "switchgear",
+            "label": "HT/LV Switchgear",
+            "code": "SW",
+            "description": "High Tension & Low Voltage Industrial Switchgear",
+            "products": [
+                {
+                    "id": "ht-vcb",
+                    "name": "HT Vacuum Circuit Breakers (VCB)",
+                    "shortName": "HT VCB",
+                    "code": "APE-VCB",
+                    "tag": "HT Panel",
+                    "tagColor": "red",
+                    "description": "Indoor and outdoor HT VCB panels engineered for reliable high-voltage switching and protection in industrial substations.",
+                    "specs": [
+                        { "label": "Voltage", "value": "11kV / 33kV" },
+                        { "label": "Type", "value": "Indoor / Outdoor" },
+                        { "label": "Breaking", "value": "Vacuum Interruption" },
+                        { "label": "Standard", "value": "IEC 62271" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/switchgear/ht-vcb-1.jpg", "alt": "HT vacuum circuit breaker panel front view" }
+                    ]
+                },
+                {
+                    "id": "ht-rmu",
+                    "name": "HT Ring Main Units (RMU)",
+                    "shortName": "HT RMU",
+                    "code": "APE-RMU",
+                    "tag": "Gas Insulated",
+                    "tagColor": "blue",
+                    "description": "Compact gas/air-insulated ring main units for reliable medium-voltage distribution network connectivity and switching.",
+                    "specs": [
+                        { "label": "Insulation", "value": "Gas / Air" },
+                        { "label": "Voltage", "value": "Up to 36kV" },
+                        { "label": "Design", "value": "Compact Modular" },
+                        { "label": "Standard", "value": "IEC 62271-200" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/switchgear/ht-rmu.png", "alt": "HT ring main unit front view" },
+                        { "src": "/images/products/switchgear/ht-rmu-2.jpg", "alt": "HT ring main unit internal modules" }
+                    ]
+                },
+                {
+                    "id": "acb-mccb",
+                    "name": "Air Circuit Breakers (ACB) & MCCB",
+                    "shortName": "ACB / MCCB",
+                    "code": "APE-ACB",
+                    "tag": "LV Breaker",
+                    "tagColor": "blue",
+                    "description": "Industrial-grade low-voltage air circuit breakers and moulded case circuit breakers for reliable overcurrent protection in LV panels.",
+                    "specs": [
+                        { "label": "Type", "value": "ACB / MCCB" },
+                        { "label": "Voltage", "value": "Up to 1000V AC" },
+                        { "label": "Current", "value": "Up to 6300A (ACB)" },
+                        { "label": "Protection", "value": "O/C, S/C, E/F" }
+                    ],
+                    "images": [
+                        { "src": "/images/products/switchgear/acb-mccb-1.jpg", "alt": "Air circuit breaker distribution board front view" },
+                        { "src": "/images/products/switchgear/acb-mccb-2.jpg", "alt": "MCCB units close-up" }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "transformers",
+            "label": "Transformers",
+            "code": "TR",
+            "description": "Specialized Industrial & Isolation Transformers",
+            "products": [
+                {
+                    "id": "isolation-transformer",
+                    "name": "Hermetically Sealed Isolation Transformer",
+                    "shortName": "Isolation Transformer",
+                    "code": "APE-ISO",
+                    "tag": "Medical Grade",
+                    "tagColor": "blue",
+                    "description": "Noise-attenuating, dual-shielded, hermetically sealed isolation transformers for IT data centres, medical equipment, and sensitive electronics.",
+                    "specs": [
+                        { "label": "Shielding", "value": "Dual Electrostatic Shield" },
+                        { "label": "Attenuation", "value": "> 120 dB Common-Mode Noise" },
+                        { "label": "Cooling", "value": "ONAN (Hermetically Sealed)" },
+                        { "label": "Rating", "value": "1 kVA – 500 kVA" },
+                        { "label": "Standard", "value": "IS 2026 / IEC 60076" }
+                    ],
+                    "applications": "Data Centers, Hospitals, Precision Manufacturing, Labs",
+                    "images": [
+                        { "src": "/images/products/transformers/isolation-transformer-1.jpg", "alt": "Hermetically sealed isolation transformer front view" },
+                        { "src": "/images/products/transformers/isolation-transformer-2.jpg", "alt": "Isolation transformer cooling fins close-up" },
+                        { "src": "/images/products/transformers/isolation-transformer-3.jpg", "alt": "Isolation transformer installed in facility" }
+                    ]
+                },
+                {
+                    "id": "k-factor-transformer",
+                    "name": "K-Factor Transformer",
+                    "shortName": "K-Factor Transformer",
+                    "code": "APE-KFT",
+                    "tag": "Non-Linear",
+                    "tagColor": "red",
+                    "description": "Step-up/step-down distribution transformers rated for harmonic heating and non-linear loads with K-factor ratings up to K-20.",
+                    "specs": [
+                        { "label": "K-Factor Rating", "value": "K4, K7, K13, K20" },
+                        { "label": "Load Rating", "value": "Harmonic-Rich / Non-Linear" },
+                        { "label": "Design", "value": "Reduced Neutral Conductor Heating" },
+                        { "label": "Rating", "value": "25 kVA – 2500 kVA" },
+                        { "label": "Cooling", "value": "ONAN / ONAF" },
+                        { "label": "Standard", "value": "ANSI/IEEE C57.110" }
+                    ],
+                    "applications": "UPS Systems, VFDs, Server Rooms, Commercial Buildings",
+                    "images": [
+                        { "src": "/images/products/transformers/k-factor-transformer-1.jpg", "alt": "K-factor rated distribution transformer front view" },
+                        { "src": "/images/products/transformers/k-factor-transformer-2.jpg", "alt": "K-factor transformer nameplate close-up" },
+                        { "src": "/images/products/transformers/k-factor-transformer-3.jpg", "alt": "K-factor transformer installed in server room" }
+                    ]
+                },
+                {
+                    "id": "distribution-transformer",
+                    "name": "Distribution Transformer",
+                    "shortName": "Distribution Transformer",
+                    "code": "APE-DT",
+                    "tag": "Oil-Cooled",
+                    "tagColor": "blue",
+                    "description": "Oil-cooled step-down distribution transformer for reliable voltage transformation in substations, commercial buildings, and rural electrification networks.",
+                    "specs": [
+                        { "label": "Voltage Ratio", "value": "11kV / 433V (Custom Available)" },
+                        { "label": "Rating", "value": "25 kVA – 2500 kVA" },
+                        { "label": "Vector Group", "value": "Dyn11 / Yyn0" },
+                        { "label": "Cooling", "value": "ONAN" },
+                        { "label": "Losses", "value": "BEE 5-Star Rated (Low-Loss Core)" },
+                        { "label": "Standard", "value": "IS 1180 / IEC 60076" }
+                    ],
+                    "applications": "Industrial Substations, Commercial Buildings, Rural Electrification",
+                    "images": [
+                        { "src": "/images/products/transformers/distribution-transformer-1.jpg", "alt": "Oil-cooled distribution transformer front view" },
+                        { "src": "/images/products/transformers/distribution-transformer-2.jpg", "alt": "Distribution transformer radiator fins close-up" },
+                        { "src": "/images/products/transformers/distribution-transformer-3.jpg", "alt": "Distribution transformer installed at substation" }
+                    ]
+                }
+            ]
+        }
+    ]
+}
