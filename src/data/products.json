@@ -242,6 +242,36 @@
                     "images": [
                         { "src": "/images/products/solar-bess/g12r-topcon-1.jpg", "alt": "G12R TOPCon module front view" }
                     ]
+                },
+                {
+                    "id": "flat-roof-mounting",
+                    "name": "Flat Roof Solar Mounting System",
+                    "shortName": "Flat Roof Mounting",
+                    "code": "APE-FRM",
+                    "tag": "Rooftop",
+                    "tagColor": "blue",
+                    "description": "Designed for fast, secure, and cost-effective installation on flat rooftops, this mounting system features lightweight, corrosion-resistant construction and is available in both penetrating and non-penetrating configurations. Engineered to support a wide range of solar PV modules, it delivers long-term structural stability, simplified installation, and reliable performance across residential, commercial, and industrial applications.",
+                    "specs": [],
+                    "images": [
+                        { "src": "/images/products/solar-bess/flat-roof-mounting-1.png", "alt": "Flat roof solar mounting system installed on rooftop" },
+                        { "src": "/images/products/solar-bess/flat-roof-mounting-2.png", "alt": "Flat roof mounting system structural components close-up" },
+                        { "src": "/images/products/solar-bess/flat-roof-mounting-3.png", "alt": "Flat roof mounting system with solar modules installed" }
+                    ]
+                },
+                {
+                    "id": "ground-mount-system",
+                    "name": "Ground Mount Solar Mounting System",
+                    "shortName": "Ground Mount System",
+                    "code": "APE-GMS",
+                    "tag": "Utility-Scale",
+                    "tagColor": "green",
+                    "description": "Designed for utility-scale, commercial, and industrial solar installations, this ground mounting system features a high-strength, lightweight structure with pre-engineered components for faster installation and site-specific adaptability. Engineered for long-term durability and structural reliability, it supports multiple foundation types while delivering stable performance in diverse environmental conditions.",
+                    "specs": [],
+                    "images": [
+                        { "src": "/images/products/solar-bess/ground-mount-system-1.png", "alt": "Ground mount solar mounting system installed at utility-scale site" },
+                        { "src": "/images/products/solar-bess/ground-mount-system-2.png", "alt": "Ground mount system foundation and structure close-up" },
+                        { "src": "/images/products/solar-bess/ground-mount-system-3.png", "alt": "Ground mount system with solar array installed" }
+                    ]
                 }
             ]
         },
