@@ -41,7 +41,7 @@ const fieldVariants: Variants = {
 };
 
 // 🔑 Get this from https://web3forms.com — free, no signup wall, just enter your email
-const WEB3FORMS_ACCESS_KEY = 'f9de1a6c-1614-4ecf-ab75-e34887497b8a';
+const WEB3FORMS_ACCESS_KEY = 'd8614dfe-e773-463c-8465-2dedca8b8be1';
 
 export default function ContactForm() {
   const [form, setForm] = useState<FormState>(initialForm);
